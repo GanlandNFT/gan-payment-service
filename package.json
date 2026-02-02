@@ -1,0 +1,28 @@
+{
+  "name": "gan-payment-service",
+  "version": "1.0.0",
+  "description": "Professional payment infrastructure for $GAN token transactions",
+  "type": "module",
+  "main": "src/index.mjs",
+  "scripts": {
+    "dev": "node src/index.mjs",
+    "worker": "wrangler dev",
+    "deploy": "wrangler deploy",
+    "db:setup": "node src/db/setup.mjs",
+    "monitor": "node src/monitor.mjs"
+  },
+  "dependencies": {
+    "@supabase/supabase-js": "^2.39.0",
+    "viem": "^2.0.0"
+  },
+  "devDependencies": {
+    "wrangler": "^3.0.0"
+  },
+  "keywords": ["gan", "payment", "base", "erc20", "nft"],
+  "author": "GanlandNFT",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/GanlandNFT/gan-payment-service.git"
+  }
+}

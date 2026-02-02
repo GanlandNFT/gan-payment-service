@@ -1,0 +1,21 @@
+name = "gan-payment-service"
+main = "src/worker.mjs"
+compatibility_date = "2024-01-01"
+
+# Account ID (GanlandNFT Cloudflare account)
+account_id = "a187f5f1feb6f1e811cbdeb46060be88"
+
+# Custom domain (optional)
+# routes = [{ pattern = "payments.ganlandnft.workers.dev", zone_name = "ganlandnft.workers.dev" }]
+
+[vars]
+# Public config (non-sensitive)
+CHAIN = "base"
+CHAIN_ID = "8453"
+
+# Secrets (set via wrangler secret put)
+# SUPABASE_URL = "..."
+# SUPABASE_KEY = "..."  
+# ALCHEMY_API_KEY = "..."
+# ALCHEMY_WEBHOOK_SECRET = "..."
+# SERVICE_API_KEY = "..."
